@@ -1487,3 +1487,12 @@ body.light-theme .main-header {
 #preloader {
     display: none !important;
 }
+.project-cover {
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 64px;
+    background: var(--header);
+    border-bottom: 1px solid var(--border);
+}
